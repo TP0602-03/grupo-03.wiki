@@ -87,3 +87,53 @@ En "cells" seteamos los valores iniciales de los atributos de las celdas. Aquí 
         ...
     ]
 
+En la seccion "regions" se definen las distintas regiones del tablero y qué reglas deben cumplirse en cada una. Aquí decimos que en la región "all_corners" (el grafo formado por todas las esquinas de las celdas como vértices, que se van uniendo con aristas al jugar) el grafo debe cumplir la regla <RuleGraphHasOneCycle>; también, en la región "all_cells" (todas las celdas del tablero) se debe cumplir la regla <RuleCountSetAttributes>, cada celda debe tener la misma cantidad de paredes que el número que tiene en su interior.
+
+	 "regions": [
+		{
+		  "region": {
+		    "type": "all_corners",
+		    "rules": [
+		      {
+		        "rule": {
+		          "name": "RuleGraphHasOneCycle"
+		        }
+		      }
+		    ]
+		  }
+		},
+		{
+		  "region": {
+		    "type": "all_cells",
+		    "rules": [
+		      {
+		        "rule": {
+		          "name": "RuleCountSetAttributes",
+		          "attribute": "num",
+		          "attributes": [
+		            "left",
+		            "right",
+		            "top",
+		            "bottom"
+		          ]
+		        }
+		      }
+		    ]
+		  }
+		}
+	  ]
+
+En la seccion "restrictions" definimos cuáles atributos se pueden modificar de cada celda, y cuáles son los valores posibles para cada uno. Acá decimos que el atributo "left" puede modificarse en todas las celdas del tablero y sólo puede tomar los valores "leftVerticalPipe" o "".
+	"restrictions": [
+		{
+		  "attribute": "left",
+		  "allowedPositions": [
+		    [0, 0], [0, 1], [0, 2], [1, 0], [1, 1], [1, 2], [2, 0], [2, 1], [2, 2]
+		  ],
+		  "allowedValues": [
+		    "leftVerticalPipe",
+		    ""
+		  ]
+		},
+		...
+	]
