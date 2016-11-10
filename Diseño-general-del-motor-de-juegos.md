@@ -30,4 +30,5 @@ La acción de deshacer una jugada se resuelve simplemente con una pila. Cada vez
 
 **Rule** y **Action** son clases abstractas, pero bien podrían ser interfaces, ya que en el único método que se declara en ellas no hay ninguna implementación, que se delega a las reglas y acciones concretas, **RuleXXX** y **XXXAction**. Las interfaces/clases abstractas **Rule** y **Action** se crearon para que sea posible agregar y modificar fácilmente reglas y acciones, sin tener que alterar de ninguna forma **Game** o **Region**, ya que ellos sólo saben que las reglas se pueden chequear con el método **check()**, y que las acciones se pueden ejecutar con **run()**.
 
+Resumiendo: un juego consiste de un grafo donde cada nodo tiene atributos con valores. Una jugada consiste en setear un valor a un atributo de uno de los nodos, y realizar ciertas acciones sobre otros nodos o aristas. La validación de reglas se lleva a cabo por regiones: cada región consiste de un conjunto de nodos, y ciertas reglas que deben cumplirse para esos nodos.
 
