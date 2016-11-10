@@ -49,3 +49,41 @@ En "editables" definimos cuáles son los atributos editables y cuáles son los v
 		},
         ...
     ]
+
+En "cells" seteamos los valores iniciales de los atributos de las celdas. Aquí vemos que la celda en la fila 0 y columna 0 (esquina superior izquierda del tablero), inicialmente los atributos "left", "right", "bottom" y "top" tienen el valor "", porque ninguna de las 4 paredes de la celda está marcada. La celda en la fila 0 y columna 1 además, tiene el atributo "num" con valor 3, que es el número central de esa celda.
+
+	"cells": [
+		{
+		  "r": 0,
+		  "c": 0,
+		  "attributes": {
+		    "left": "",
+		    "right": "",
+		    "top": "",
+		    "bottom": ""
+		  }
+		},
+		{
+		  "r": 0,
+		  "c": 1,
+		  "attributes": {
+		    "num": 3,
+		    "left": "",
+		    "right": "",
+		    "top": "",
+		    "bottom": ""
+		  }
+		},
+		{
+		  "r": 0,
+		  "c": 2,
+		  "attributes": {
+		    "left": "",
+		    "right": "",
+		    "top": "",
+		    "bottom": ""
+		  }
+		},
+        ...
+    ]
+
