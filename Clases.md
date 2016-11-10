@@ -54,12 +54,20 @@ Se encarga de parsear un archivo JSON que contiene la definición de un juego <G
 
 ## rule
 ### Rule
+Clase abstracta que representa una regla a chequear. Cuando todas las reglas se cumplen termina el juego. Sólo se especifica el método check, que recibe una lista de <GraphVertex> y devuelve true si la regla se cumple o false si no.
+
 ### RuleAllVerticesHaveAttribute
+Chequea que todos los vértices recibidos tengan un atributo determinado.
 ### RuleCheckOperationResult
+Chequea que el resultado de una operación aplicada en cadena sobre todos los vértices tenga el resultado esperado. Por ejemplo, en el juego Inshi No Heya, la operación es el producto de los números en las celdas de cada región, y el valor esperado es el número de esa región.
 ### RuleCountSetAttributes
+Chequea que el número de vértices con determinado atributo sea igual a un valor esperado. Por ejemplo, en el juego Country Road, verifica que la cantidad de celdas en una región que tienen una linea sea igual al número que se indica en esa región.
 ### RuleCountVertexEdges
+Chequea que la cantidad de aristas de un vértice sea igual al número indicado por otro atributo de ese vértice. Por ejemplo, en el juego Gokigen Naname, se espera que la cantidad de aristas en cada círculo de las intersecciones sea igual al número allí indicado.
 ### RuleCountVertWithAttributeValue
+Chequea que la cantidad de vértices con determinado valor para un atributo sea igual a un número esperado. Por ejemplo, en el juego Yajilin, en la región indicada por cada una de las celdas iniciales, las que tienen un número y una flecha, se espera que la cantidad de celdas negras sea igual a ese número.
 ### RuleDistinctValues
+Chequea que todos los vértices tengan un valor diferente para cierto atributo. Por ejemplo, en el Sudoku, en cada fila, columna o cuadrado todas las celdas deben tener un número distinto.
 ### RuleGraphAdjacentDontShareAttributeValue
 ### RuleGraphHasNoCycles
 ### RuleGraphHasOneCycle
