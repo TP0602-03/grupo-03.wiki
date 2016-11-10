@@ -14,8 +14,10 @@ Acción de afectar un atributo de otra celda del juego, además de la celda actu
 ##controller
 
 ### ConsoleController
+Permite "jugar" por consola.
 ### Controller
 ### JsonFileController
+Lee las jugadas de un archivo JSON y las ejecuta sobre el Game.
 ### MouseCellHandler
 Controlador que se encarga de realizar las llamadas correspondientes al modelo cuando se hace click sobre una celda, y pedirle a la vista que se actualice después de cada jugada.
 
@@ -31,10 +33,15 @@ Representa un grafo en forma de grilla rectangular. Es decir, los vértices est�
 ## move
 
 ### InvalidMove
+Jugada invalida, no se ejecuta.
 ### InvalidMoveException
+Excepcion que se lanza cuando se quiere ejecutar una jugada invalida.
 ### Move
+Encapsula un movimiento en el tablero. El mismo se caracteriza por un atributo, un valor y una posicion del tablero.
 ### MoveFactory
+Crea jugadas validas o invalidas segun los valores que se quieren aplicar al tablero esten o no permitidos y las posiciones sean editables
 ### ValidMove
+Jugada valida. Modifica al tablero.
 
 ## parser
 ### ActionParser
@@ -90,6 +97,7 @@ Chequea que los dos vértices recibidos no compartan el mismo valor para un atri
 ### ImageResizer
 ### ImageTranslator
 ### JsonFileView
+Imprime el estado del tablero a un archivo, junto con la lista de jugadas que se realizaron y sus atributos.
 ### MainValuePicker
 ### Game
 ### Main
