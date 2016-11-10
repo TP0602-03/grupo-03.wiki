@@ -61,7 +61,7 @@ Chequea que todos los vértices recibidos tengan un atributo determinado.
 ### RuleCheckOperationResult
 Chequea que el resultado de una operación aplicada en cadena sobre todos los vértices tenga el resultado esperado. Por ejemplo, en el juego Inshi No Heya, la operación es el producto de los números en las celdas de cada región, y el valor esperado es el número de esa región.
 ### RuleCountSetAttributes
-Chequea que el número de vértices con determinado atributo sea igual a un valor esperado. Por ejemplo, en el juego Country Road, verifica que la cantidad de celdas en una región que tienen una linea sea igual al número que se indica en esa región.
+Chequea que el número atributos con valor para cada vértice sea igual a un valor esperado. Por ejemplo, esto sirve para chequear que en el Slitherlink cada celda tenga exactamente la cantidad indicada de "paredes" a su alrededor.
 ### RuleCountVertexEdges
 Chequea que la cantidad de aristas de un vértice sea igual al número indicado por otro atributo de ese vértice. Por ejemplo, en el juego Gokigen Naname, se espera que la cantidad de aristas en cada círculo de las intersecciones sea igual al número allí indicado.
 ### RuleCountVertWithAttributeValue
@@ -69,13 +69,19 @@ Chequea que la cantidad de vértices con determinado valor para un atributo sea 
 ### RuleDistinctValues
 Chequea que todos los vértices tengan un valor diferente para cierto atributo. Por ejemplo, en el Sudoku, en cada fila, columna o cuadrado todas las celdas deben tener un número distinto.
 ### RuleGraphAdjacentDontShareAttributeValue
+Chequea que dos vértices adyacentes no compartan el mismo valor para un atributo. Por ejemplo, en el Yajilin, no puede haber dos celdas adyacentes que sean ambas negras.
 ### RuleGraphHasNoCycles
+Chequea que el grafo formado por los vértices no tenga ciclos. Por ejemplo, en el Gokigen Naname, las diagonales dibujadas en cada celda no pueden formar un ciclo.
 ### RuleGraphHasOneCycle
+Chequea que el grafo formado por los vértices tenga exactamente un ciclo, y el grafo _sea_ sólo un ciclo, por ejemplo en el Slitherlink o el Country Road.
 ### RuleOneEntryOneExit
+Chequea que los vértices recibidos tenga exactamente dos conexiones hacia el exterior. Por ejemplo, en el Country Road, el ciclo puede entrar y salir de una región una sola vez.
 ### RuleTotalVertexWithAttributeEqual
+Chequea que el número de vértices con determinado atributo sea igual a un valor esperado. Por ejemplo, en el juego Country Road, verifica que la cantidad de celdas en una región que tienen una linea sea igual al número que se indica en esa región.
 ### RuleTwoDontShareAttributeValue
-
+Chequea que los dos vértices recibidos no compartan el mismo valor para un atributo. Por ejemplo, en el Country Road dos celdas adyacentes no pueden estar ambas vacías si están en distintas regiones.
 ## view
+
 ### BoardGameView
 ### BoardViewCreator
 ### CellView
