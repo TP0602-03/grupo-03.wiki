@@ -90,16 +90,30 @@ Chequea que los dos vértices recibidos no compartan el mismo valor para un atri
 ## view
 
 ### BoardGameView
+Representa la vista del tablero. Se encarga de dibujar tanto las celdas como los vértices.
 ### BoardViewCreator
+A partir de un juego, se encarga de crear la vista del tablero.
 ### CellView
+Representa la vista de una celda. Se encarga de mostrar las imágenes correspondientes según los valores que adopte la celda en el modelo.
 ### IconValue
+Representa una característica del modelo, para que pueda ser utilizado por la vista.
 ### ImageManager
+Se encarga de obtener y cargar las imágenes correspondientes a las características de las celdas del modelo.
 ### ImageResizer
+Se encarga de ajustar y normalizar a las imágenes según las dimensiones del monitor donde se esté corriendo el juego.
 ### ImageTranslator
+Se encarga de relacionar características del modelo con imágenes. Dada una característica, la 'traduce' en su equivalente imagen.
 ### JsonFileView
 Imprime el estado del tablero a un archivo, junto con la lista de jugadas que se realizaron y sus atributos.
 ### MainValuePicker
+Se encarga de proveer un input al usuario: es la clase encargada de mostrar las jugadas posibles en la vista.
+
+## Main Classes
 ### Game
+Se encarga de ser el nexo entre el modelo y la vista. Como si fuera un facade.
 ### Main
+Representa la clase principal. Hace correr la aplicación.
 ### MainWindow
+Representa la ventana principal. Tiene como responsabilidad capturar los eventos que genere el usuario, en orden de realizar jugadas.
 ### Region
+Se encarga de chequear las reglas asociadas a un conjunto determinado de celdas.
