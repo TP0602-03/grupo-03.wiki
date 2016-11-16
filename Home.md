@@ -5,8 +5,15 @@ Trabajo Practico de la materia Técnicas de Diseño de la Facultad de Ingenierí
 
 #Panorama general del diseño
 
+# Archivo de configuración
+## Reglas
+## Tablero
+## Celdas
+## Atributos
+## Editables
+## Regiones
+
 # Agregar nuevos juegos
-## Archivo de configuración
 
 ## Interfaz Gráfica
 
