@@ -69,54 +69,86 @@ Chequea que todos los vértices recibidos tengan un atributo determinado.
 *"attribute": nombre del atributo sobre el que se quiere chequear la regla.
 ### RuleCheckOperationResult
 Chequea que el resultado de una operación aplicada en cadena sobre todos los vértices tenga el resultado esperado. Por ejemplo, en el juego Inshi No Heya, la operación es el producto de los números en las celdas de cada región, y el valor esperado es el número de esa región.
+
 *Parámetros* (que deben incluirse en el Json del juego):
+
 *"type": operación a realizar. Puede ser "sum" (suma) o "product" (multiplicación).
 *"attribute": nombre del atributo sobre el cual se realizará la operación.
 *"expected": resultado esperado de la operación sobre todos los vértices.
+
 ### RuleCountSetAttributes
 Chequea que el número atributos con valor para cada vértice sea igual a un valor esperado. Por ejemplo, esto sirve para chequear que en el Slitherlink cada celda tenga exactamente la cantidad indicada de "paredes" a su alrededor.
+
 *Parámetros* (que deben incluirse en el Json del juego):
+
 *"attributes": listado de atributos que se verificarán.
 *"expected": cantidad de atributos con valor esperado.
+
 ### RuleCountVertexEdges
 Chequea que la cantidad de aristas de un vértice sea igual al número indicado por otro atributo de ese vértice. Por ejemplo, en el juego Gokigen Naname, se espera que la cantidad de aristas en cada círculo de las intersecciones sea igual al número allí indicado.
+
 *Parámetros* (que deben incluirse en el Json del juego):
+
 *"expected": cantidad de vértices esperada.
+
 ### RuleCountVertWithAttributeValue
 Chequea que la cantidad de vértices con determinado valor para un atributo sea igual a un número esperado. Por ejemplo, en el juego Yajilin, en la región indicada por cada una de las celdas iniciales, las que tienen un número y una flecha, se espera que la cantidad de celdas negras sea igual a ese número.
+
 *Parámetros* (que deben incluirse en el Json del juego):
+
 *"attribute": nombre del atributo.
 *"value": valor del atributo que se va a contar en la región.
 *"expected": cantidad de vértices con ese valor para ese atributo esperado en la región.
+
 ### RuleDistinctValues
 Chequea que todos los vértices tengan un valor diferente para cierto atributo. Por ejemplo, en el Sudoku, en cada fila, columna o cuadrado todas las celdas deben tener un número distinto.
+
 *Parámetros* (que deben incluirse en el Json del juego):
+
 *"attribute": nombre del atributo.
+
 ### RuleGraphAdjacentDontShareAttributeValue
 Chequea que dos vértices adyacentes no compartan el mismo valor para un atributo. Por ejemplo, en el Yajilin, no puede haber dos celdas adyacentes que sean ambas negras.
+
 *Parámetros* (que deben incluirse en el Json del juego):
+
 *"attribute": nombre del atributo.
 *"value": valor del atributo que no se puede compartir entre dos vértices.
+
 ### RuleGraphHasNoCycles
 Chequea que el grafo formado por los vértices no tenga ciclos. Por ejemplo, en el Gokigen Naname, las diagonales dibujadas en cada celda no pueden formar un ciclo.
+
 *Parámetros* (que deben incluirse en el Json del juego):
+
 * -
+
 ### RuleGraphHasOneCycle
 Chequea que el grafo formado por los vértices tenga exactamente un ciclo, y el grafo _sea_ sólo un ciclo, por ejemplo en el Slitherlink o el Country Road.
+
 *Parámetros* (que deben incluirse en el Json del juego):
+
 * -
+
 ### RuleOneEntryOneExit
 Chequea que los vértices recibidos tenga exactamente dos conexiones hacia el exterior. Por ejemplo, en el Country Road, el ciclo puede entrar y salir de una región una sola vez.
+
 *Parámetros* (que deben incluirse en el Json del juego):
+
 * -
+
 ### RuleTotalVertexWithAttributeEqual
 Chequea que el número de vértices con determinado atributo sea igual a un valor esperado. Por ejemplo, en el juego Country Road, verifica que la cantidad de celdas en una región que tienen una linea sea igual al número que se indica en esa región.
+
 *Parámetros* (que deben incluirse en el Json del juego):
+
 *"attribute": nombre del atributo.
 *"expected": cantidad esperada de vértices con ese atributo.
+
 ### RuleTwoDontShareAttributeValue
 Chequea que los dos vértices recibidos no compartan el mismo valor para un atributo. Por ejemplo, en el Country Road dos celdas adyacentes no pueden estar ambas vacías si están en distintas regiones.
+
 *Parámetros* (que deben incluirse en el Json del juego):
+
 *"attribute": nombre del atributo.
 *"value": valor del atributo que no pueden compartir.
 
