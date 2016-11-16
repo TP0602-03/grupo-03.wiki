@@ -133,12 +133,12 @@ Para ver las reglas disponibles, ir a [Reglas](https://github.com/TP0602-03/grup
 
 Los tipos de regiones (*"type"* de cada región) disponibles son:
 
-* all_cells: todas las vértices del grafo correspondientes a las celdas.
-* all_edges: todos los vértices del grafo correspondientes a los bordes de las celdas.
-* all_corners: todas los vértices del grafo correspondientes a las esquinas de las celdas.
-* edges: vértices del grafo correspondientes a todos los bordes de las celdas especificadas.
-* corners: vértices del grafo correspondientes a todas las esquinas de las celdas especificadas.
-* custom: vértices del grafo correspondientes a todas las celdas especificadas. Cuando las celdas forman un rectángulo, puede reemplazarse por *rectangle* para ahorrar líneas. Si son todas las celdas de una columna o fila, puede reemplazarse por *column* o *row*, respectivamente.
+* *all_cells*: todas las vértices del grafo correspondientes a las celdas.
+* *all_edges*: todos los vértices del grafo correspondientes a los bordes de las celdas.
+* *all_corners*: todas los vértices del grafo correspondientes a las esquinas de las celdas.
+* *edges*: vértices del grafo correspondientes a todos los bordes de las celdas especificadas.
+* *corners*: vértices del grafo correspondientes a todas las esquinas de las celdas especificadas.
+* *custom*: vértices del grafo correspondientes a todas las celdas especificadas. Cuando las celdas forman un rectángulo, puede reemplazarse por *rectangle* para ahorrar líneas. Si son todas las celdas de una columna o fila, puede reemplazarse por *column* o *row*, respectivamente.
 
 Para todos los tipos anteriores, hay que agregar un atributo "cells" a la región para indicar cuáles celdas serán incluídas (o esquinas o bordes de qué celdas), de la siguiente forma:
 
@@ -171,7 +171,30 @@ Para todos los tipos anteriores, hay que agregar un atributo "cells" a la regió
           }
         }
 
-* rectangle: vértices del grafo correspondientes
+* *rectangle*: vértices del grafo correspondientes a las celdas que forman un rectángulo. Por ejemplo, para una región que incluye las celdas (0,0),(0,1),(0,2),(1,0),(1,1),(1,2) se puede definir:
+
+    "region": {
+        "type": "rectangle",
+        "rectangle": {
+          "r_min": 0,
+          "c_min": 0,
+          "r_max": 1,
+          "c_max": 2
+        },
+        ...
+    }
+
+(Se indican la celda superior izquierda y la inferior derecha)
+
+* row: vértices del grafo correspondientes a todas las celdas de una fila. Por ejemplo, para todas las celdas de la fila 0:
+
+    "region": {
+        "type": "row",
+        "row": 0
+        ...
+    }
+
+* column: igual al anterior, pero para columnas, cambiando "row" por "column".
 
 ***
 
