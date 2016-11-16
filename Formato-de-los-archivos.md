@@ -186,7 +186,7 @@ Para todos los tipos anteriores, hay que agregar un atributo "cells" a la regió
 
 (Se indican la celda superior izquierda y la inferior derecha)
 
-* row: vértices del grafo correspondientes a todas las celdas de una fila. Por ejemplo, para todas las celdas de la fila 0:
+* *row*: vértices del grafo correspondientes a todas las celdas de una fila. Por ejemplo, para todas las celdas de la fila 0:
 
     "region": {
         "type": "row",
@@ -194,7 +194,7 @@ Para todos los tipos anteriores, hay que agregar un atributo "cells" a la regió
         ...
     }
 
-* column: igual al anterior, pero para columnas, cambiando "row" por "column".
+* *column*: igual al anterior, pero para columnas, cambiando "row" por "column".
 
 ***
 
