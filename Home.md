@@ -1,6 +1,11 @@
 #Trabajo Practico de la materia Técnicas de Diseño de la Facultad de Ingeniería de Buenos Aires.
 
 #Integrantes
+- Christian Pedersen
+- Manuel Battan
+- Sebastian Elizalde
+- Martin Volpe
+- Jonathan Moguilevsky
 - Luciano Raineri Marchina
 
 
@@ -47,7 +52,8 @@ Por ejemplo, en un Sudoku de 3x3:
         "allowedValues": ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
     }]
 ```
-
+Donde todas las celdas son editables excepto las que contienen los hints y donde el atributo que se puede editar es el "num" con valores de 1 a 9.
+Si hubiera mas atributos editables, se debe definir por cada uno un JsonObject en "restrictions" que contenga las celdas donde se puede editar y sus valores posibles.
 
 
 
