@@ -31,7 +31,8 @@ Ejemplos de juegos posibles a desarrollar con el mismo son:
 En el archivo se deben definir las "restricciones", refiriéndose a las celdas que se pueden editar y los valores que se admiten dichas celdas.
 
 Por ejemplo, en un Sudoku de 3x3:
-        `"restrictions": [
+        ```json
+        "restrictions": [
             {
               "attribute": "num",
               "allowedPositions": [
@@ -39,7 +40,7 @@ Por ejemplo, en un Sudoku de 3x3:
               ],
               "allowedValues": ["1","2","3","4","5","6","7","8","9"]
             }
-          ]`
+          ]```
 
 
 
