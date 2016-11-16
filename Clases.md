@@ -75,7 +75,7 @@ Chequea que el resultado de una operación aplicada en cadena sobre todos los v�
 
 *Parámetros* (que deben incluirse en el Json del juego):
 
-* "type": operación a realizar. Puede ser "sum" (suma) o "product" (multiplicación).
+* "operator": operación a realizar. Puede ser "sum" (suma) o "product" (multiplicación).
 * "attribute": nombre del atributo sobre el cual se realizará la operación.
 * "expected": resultado esperado de la operación sobre todos los vértices.
 
