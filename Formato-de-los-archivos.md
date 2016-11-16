@@ -9,6 +9,8 @@ Aquí definimos el nombre del juego y el tamaño del tablero (cantidad de celdas
      },
 
 
+***
+
 En "editables" definimos cuáles son los atributos editables y cuáles son los valores posibles para cada uno. También definimos las acciones a realizar para cada valor de cada atributo. Vemos que acá al setear el atributo "left" a "leftVerticalPipe" de una celda de Slitherlink (equivale a marcar la pared izquierda de la celda), se agrega una arista ("add_edge") entre el vértice los dos vértices izquierdos de la celda (sus esquinas, "bottomLeft" y "topLeft"), y a su vez seteamos el atributo "right" de su celda vecina izquierda a "rightVerticalPipe". Cuando se setea "left" a "" (se borra la pared izquierda de la celda), se hace lo mismo con el "right" de su vecina izquierda, y se remueve la arista ("remove_edge") agregada anteriormente.
 
 	"editables": [
@@ -50,6 +52,8 @@ En "editables" definimos cuáles son los atributos editables y cuáles son los v
         ...
     ]
 
+***
+
 En "cells" seteamos los valores iniciales de los atributos de las celdas. Aquí vemos que la celda en la fila 0 y columna 0 (esquina superior izquierda del tablero), inicialmente los atributos "left", "right", "bottom" y "top" tienen el valor "", porque ninguna de las 4 paredes de la celda está marcada. La celda en la fila 0 y columna 1 además, tiene el atributo "num" con valor 3, que es el número central de esa celda.
 
 	"cells": [
@@ -86,6 +90,8 @@ En "cells" seteamos los valores iniciales de los atributos de las celdas. Aquí 
 		},
         ...
     ]
+
+***
 
 En la seccion "regions" se definen las distintas regiones del tablero y qué reglas deben cumplirse en cada una. Aquí decimos que en la región "all_corners" (el grafo formado por todas las esquinas de las celdas como vértices, que se van uniendo con aristas al jugar) el grafo debe cumplir la regla <RuleGraphHasOneCycle>; también, en la región "all_cells" (todas las celdas del tablero) se debe cumplir la regla <RuleCountSetAttributes>, cada celda debe tener la misma cantidad de paredes que el número que tiene en su interior.
 
@@ -125,6 +131,50 @@ En la seccion "regions" se definen las distintas regiones del tablero y qué reg
 
 Para ver las reglas disponibles, ir a [Reglas](https://github.com/TP0602-03/grupo-03/wiki/Clases#rule).
 
+Los tipos de regiones (*"type"* de cada región) disponibles son:
+
+* all_cells: todas las vértices del grafo correspondientes a las celdas.
+* all_edges: todos los vértices del grafo correspondientes a los bordes de las celdas.
+* all_corners: todas los vértices del grafo correspondientes a las esquinas de las celdas.
+* edges: vértices del grafo correspondientes a todos los bordes de las celdas especificadas.
+* corners: vértices del grafo correspondientes a todas las esquinas de las celdas especificadas.
+* custom: vértices del grafo correspondientes a todas las celdas especificadas. Cuando las celdas forman un rectángulo, puede reemplazarse por *rectangle* para ahorrar líneas. Si son todas las celdas de una columna o fila, puede reemplazarse por *column* o *row*, respectivamente.
+
+Para todos los tipos anteriores, hay que agregar un atributo "cells" a la región para indicar cuáles celdas serán incluídas (o esquinas o bordes de qué celdas), de la siguiente forma:
+
+        {
+          "region": {
+            "type": "custom",
+            "cells": [
+              {
+                "r": 2,
+                "c": 0
+              },
+              {
+                "r": 2,
+                "c": 1
+              },
+              {
+                "r": 2,
+                "c": 2
+              }
+            ],
+            "rules": [
+              {
+                "rule": {
+                  "name": "RuleTotalVertexWithAttributeEqual",
+                  "attribute": "lines",
+                  "value": 2
+                }
+              }
+            ]
+          }
+        }
+
+* rectangle: vértices del grafo correspondientes
+
+***
+
 En la seccion "restrictions" definimos cuáles atributos se pueden modificar de cada celda, y cuáles son los valores posibles para cada uno. Acá decimos que el atributo "left" puede modificarse en todas las celdas del tablero y sólo puede tomar los valores "leftVerticalPipe" o "".
 
 	"restrictions": [
@@ -140,5 +190,7 @@ En la seccion "restrictions" definimos cuáles atributos se pueden modificar de 
 		},
 		...
 	]
+
+***
 
 La parte visual de los juegos, cómo se ve cada celda, depende de los atributos de la misma. A partir de los atributos de cada celda, se determina qué imágenes se graficarán en la región de la pantalla correspondiente a la celda. Por lo tanto, todos los atributos que deban ser visibles al jugador deben estár incluidos en el archivo *images.json* y se debe definir cómo se verá cada valor de cada atributo. Para información específica sobre este tema, ir a [Vista](https://github.com/TP0602-03/grupo-03/wiki/Vista).
