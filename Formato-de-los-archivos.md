@@ -123,6 +123,8 @@ En la seccion "regions" se definen las distintas regiones del tablero y qué reg
 		}
 	  ]
 
+Para ver las reglas disponibles, ir a [Reglas](https://github.com/TP0602-03/grupo-03/wiki/Clases#rule)
+
 En la seccion "restrictions" definimos cuáles atributos se pueden modificar de cada celda, y cuáles son los valores posibles para cada uno. Acá decimos que el atributo "left" puede modificarse en todas las celdas del tablero y sólo puede tomar los valores "leftVerticalPipe" o "".
 
 	"restrictions": [
