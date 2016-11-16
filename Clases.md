@@ -65,8 +65,11 @@ Clase abstracta que representa una regla a chequear. Cuando todas las reglas se 
 
 ### RuleAllVerticesHaveAttribute
 Chequea que todos los vértices recibidos tengan un atributo determinado.
+
 *Parámetros* (que deben incluirse en el Json del juego):
+
 * "attribute": nombre del atributo sobre el que se quiere chequear la regla.
+
 ### RuleCheckOperationResult
 Chequea que el resultado de una operación aplicada en cadena sobre todos los vértices tenga el resultado esperado. Por ejemplo, en el juego Inshi No Heya, la operación es el producto de los números en las celdas de cada región, y el valor esperado es el número de esa región.
 
