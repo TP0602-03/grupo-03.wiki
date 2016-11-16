@@ -85,14 +85,14 @@ Chequea que el número atributos con valor para cada vértice sea igual a un val
 *Parámetros* (que deben incluirse en el Json del juego):
 
 * "attributes": listado de atributos que se verificarán.
-* "expected": cantidad de atributos con valor esperado.
+* "attribute": atributo que contiene la cantidad esperada.
 
 ### RuleCountVertexEdges
 Chequea que la cantidad de aristas de un vértice sea igual al número indicado por otro atributo de ese vértice. Por ejemplo, en el juego Gokigen Naname, se espera que la cantidad de aristas en cada círculo de las intersecciones sea igual al número allí indicado.
 
 *Parámetros* (que deben incluirse en el Json del juego):
 
-* "expected": cantidad de vértices esperada.
+* "attribute": atributo que indica la cantidad de vértices esperada.
 
 ### RuleCountVertWithAttributeValue
 Chequea que la cantidad de vértices con determinado valor para un atributo sea igual a un número esperado. Por ejemplo, en el juego Yajilin, en la región indicada por cada una de las celdas iniciales, las que tienen un número y una flecha, se espera que la cantidad de celdas negras sea igual a ese número.
@@ -145,7 +145,7 @@ Chequea que el número de vértices con determinado atributo sea igual a un valo
 *Parámetros* (que deben incluirse en el Json del juego):
 
 * "attribute": nombre del atributo.
-* "expected": cantidad esperada de vértices con ese atributo.
+* "value": cantidad esperada de vértices con ese atributo.
 
 ### RuleTwoDontShareAttributeValue
 Chequea que los dos vértices recibidos no compartan el mismo valor para un atributo. Por ejemplo, en el Country Road dos celdas adyacentes no pueden estar ambas vacías si están en distintas regiones.
