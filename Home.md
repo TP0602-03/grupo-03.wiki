@@ -1,4 +1,4 @@
-``#Trabajo Practico de la materia Técnicas de Diseño de la Facultad de Ingeniería de Buenos Aires.
+#Trabajo Practico de la materia Técnicas de Diseño de la Facultad de Ingeniería de Buenos Aires.
 
 #Integrantes
 - Luciano Raineri Marchina
@@ -31,16 +31,15 @@ Ejemplos de juegos posibles a desarrollar con el mismo son:
 En el archivo se deben definir las "restricciones", refiriéndose a las celdas que se pueden editar y los valores que se admiten dichas celdas.
 
 Por ejemplo, en un Sudoku de 3x3:
-    `"restrictions": [`
-        `{`
-          `"attribute": "num",`
-          `"allowedPositions": [`
-            `[0, 3], [1, 0], [1, 2], [1, 3], [2, 0], [2, 1], [2, 3], [3, 0]`
-          `],`
-          `"allowedValues": [`
-            `"1","2","3","4","5","6","7","8","9"]`
-        `}`
-      `]`
+    `"restrictions": [
+        {
+          "attribute": "num",
+          "allowedPositions": [
+              [0, 3], [1, 0], [1, 2], [1, 3], [2, 0], [2, 1], [2, 3], [3, 0]`
+          ],
+          "allowedValues": ["1","2","3","4","5","6","7","8","9"]
+        }
+      ]`
 
 
 
