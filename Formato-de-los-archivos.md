@@ -138,3 +138,5 @@ En la seccion "restrictions" definimos cuáles atributos se pueden modificar de 
 		},
 		...
 	]
+
+La parte visual de los juegos, cómo se ve cada celda, depende de los atributos de la misma. A partir de los atributos de cada celda, se determina qué imágenes se graficarán en la región de la pantalla correspondiente a la celda. Por lo tanto, todos los atributos que deban ser visibles al jugador deben estár incluidos en el archivo *images.json* y se debe definir cómo se verá cada valor de cada atributo. Para información específica sobre este tema, ir a [Imágenes](https://github.com/TP0602-03/grupo-03/wiki/Im%C3%A1genes).
