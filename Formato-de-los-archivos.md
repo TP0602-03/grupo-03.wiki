@@ -129,7 +129,7 @@ En la seccion "regions" se definen las distintas regiones del tablero y qué reg
 		}
 	  ]
 
-Para ver las reglas disponibles, ir a [Reglas](https://github.com/TP0602-03/grupo-03/wiki/Clases#rule).
+Para ver las reglas disponibles, ir a [Reglas](https://github.com/TP0602-03/grupo-03/wiki/Clases#rule). Allí además se explica qué campos o atributos debe tener cada objeto "rule" en el archivo Json.
 
 Los tipos de regiones (*"type"* de cada región) disponibles son:
 
