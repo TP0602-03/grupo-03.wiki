@@ -3,9 +3,6 @@
 #Integrantes
 - Luciano Raineri Marchina
 
-```
-esto es un test
-```
 
 #Introducción
 El trabajo se basa en el desarrollo de un motor de creación de juegos de tipo Nikoli. Permite, a partir de un archivo de configuración generar juegos de dicho estilo.
@@ -34,7 +31,7 @@ Ejemplos de juegos posibles a desarrollar con el mismo son:
 En el archivo se deben definir las "restricciones", refiriéndose a las celdas que se pueden editar y los valores que se admiten dichas celdas.
 
 Por ejemplo, en un Sudoku de 3x3:
-        ```json
+```json
     restrictions ": [ {
         "attribute": "num",
         "allowedPositions": [
@@ -49,7 +46,7 @@ Por ejemplo, en un Sudoku de 3x3:
         ],
         "allowedValues": ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
     }]
-        ```
+```
 
 
 
