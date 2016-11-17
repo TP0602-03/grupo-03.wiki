@@ -176,7 +176,7 @@ Imprime el estado del tablero a un archivo, junto con la lista de jugadas que se
 ### MainValuePicker
 Se encarga de proveer un input al usuario: es la clase encargada de mostrar las jugadas posibles en la vista.
 
-## Main Classes
+## Main
 ### Game
 Se encarga de ser el nexo entre el modelo y la vista. Como si fuera un facade.
 ### Main
